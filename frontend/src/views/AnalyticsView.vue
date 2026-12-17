@@ -25,6 +25,7 @@ export default {
 <template>
   <v-container>
     <h1 class="mb-4">Аналитика комментариев</h1>
+    <v-btn to="/" class="mb-4"> К списку статей </v-btn>
 
     <v-row>
       <v-col cols="12" md="4">

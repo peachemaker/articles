@@ -67,6 +67,10 @@ export default {
 <template>
   <v-container>
     <h1 class="mb-4">Список статей</h1>
+
+    <v-btn color="primary" to="/analytics" class="mb-4">
+      Аналитика комментариев
+    </v-btn>
     <v-card class="mb-4 pa-4">
       <v-card-title>
         {{ editingArticleId ? "Редактировать статью" : "Добавить статью" }}
